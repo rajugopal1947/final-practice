@@ -1,0 +1,13 @@
+Employee:
+  - name: Raju
+    age: 28
+    Address:
+      - Door No: 34/231-2
+        City: Guntur
+        State: AP
+  - name: Harsha
+    age: 31
+    Address:
+      - Door No: 38/485-1
+        City: Guntur
+        State: AP
